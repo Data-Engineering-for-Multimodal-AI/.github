@@ -6,8 +6,6 @@ Learn that work here, by doing it. Build your portfolio with 17 working projects
 
 Pick one. Run it. Make it yours.
 
-All 17 are listed in [The Playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks) repo too. If they help you, star it so other readers can find them.
-
 ## Start here
 
 1. **Pick a playbook** from the list below, or follow a learning path.
