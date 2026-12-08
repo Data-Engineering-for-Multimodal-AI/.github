@@ -6,19 +6,18 @@ Learn that work here, by doing it. Build your portfolio with 17 working projects
 
 Pick one. Run it. Make it yours.
 
-All 17 are listed in [The Playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks) repo too. If they help you, star it so other readers can find them.
+Follow this organization to see new playbooks and releases.
 
 ## Start here
 
 1. **Pick a playbook** from the list below, or follow a learning path.
 2. **Open it** in a GitHub Codespace, or clone it.
 3. **Run `make run`**, then follow the README's numbered "Run it" steps and "Try this" experiments.
+4. **Star the repo** if it helped you, so other readers can find it :)
 
 Only have time for one? Go to [Playbook 05](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-05-multimodal-feature-engineering). You'll turn self-driving car data, motion tracks and the text that explains them, into one set of features a model can learn from.
 
 <a href="https://codespaces.new/Data-Engineering-for-Multimodal-AI/playbook-05-multimodal-feature-engineering?quickstart=1"><img src="https://github.com/codespaces/badge.svg" alt="Open Playbook 05 in GitHub Codespaces" height="32"></a>
-
-<img src="https://raw.githubusercontent.com/Data-Engineering-for-Multimodal-AI/.github/main/profile/assets/demo-05.gif" alt="Playbook 05 in a terminal: make run processes 776 Waymo scenarios, then make show prints one agent's speed, distance, yielding label and text embedding next to the question and answer it came from." width="100%">
 
 ## Playbooks
 
